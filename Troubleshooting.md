@@ -8,7 +8,8 @@
 ### No button presses are registered by the MD recorder:
 
 - Make sure the interface circuit is built correctly
-- Make sure Raspberry Pi is connected correctly to the circuit and that SPI works
+- Make sure Raspberry Pi is connected correctly to the circuit
+- Make sure SPI is enabled on Raspberry Pi
 - Make sure the circuit is connected to the correct pins on the remote controller socket of the MD recorder
 
 ### The letters entered are all gibberish:
